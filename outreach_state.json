@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-11-29",
-        "sent_today": 7
+        "sent_today": 16
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8017,25 +8017,25 @@
             "app_name": "Dwellspring",
             "package": "com.dwell_spring.client",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-11-29T19:15:12.935943"
         },
         "mentalsegment@gmail.com": {
             "app_name": "Talkido",
             "package": "com.mentalsegment.tolkido",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-11-29T19:15:12.935943"
         },
         "info@funetix.org": {
             "app_name": "FUNetix 12 Hour Reading App",
             "package": "com.funetix.live",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-11-29T19:15:12.935943"
         },
         "support@gridio.io": {
             "app_name": "Gridio",
@@ -8515,6 +8515,62 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-11-29T10:26:15.598390",
+            "followup_sent_at": null
+        },
+        "support@inkedgoddesscreations.com": {
+            "app_name": "Inked Goddess Creations",
+            "package": "co.shopney.inkedgoddesscreations",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T19:15:12.935943",
+            "followup_sent_at": null
+        },
+        "runpoint@gmail.com": {
+            "app_name": "UP NYC",
+            "package": "co.shopney.upnyc",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T19:15:12.935943",
+            "followup_sent_at": null
+        },
+        "support@ecotrak.com": {
+            "app_name": "Ecotrak Techs",
+            "package": "com.ecotrak.techtrak2",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T19:15:12.935943",
+            "followup_sent_at": null
+        },
+        "info@eathlon.it": {
+            "app_name": "Eathlon",
+            "package": "com.convertify.eathlon",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T19:15:12.935943",
+            "followup_sent_at": null
+        },
+        "hello@trytendercare.com": {
+            "app_name": "tendercare",
+            "package": "com.tenderco.tender",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T19:15:12.935943",
+            "followup_sent_at": null
+        },
+        "hello@mamorifoods.com": {
+            "app_name": "Mamori Foods",
+            "package": "com.app.mamori",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T19:15:12.935943",
+            "followup_sent_at": null
+        },
+        "cs@renegadeproductsusa.com": {
+            "app_name": "Renegade Products USA",
+            "package": "co.tapcart.app.id_ofoi4cplGT",
+            "source": "google_play",
+            "status": "PENDING",
+            "first_sent_at": null,
             "followup_sent_at": null
         }
     },
@@ -28545,7 +28601,22 @@
         "com.orvvit.app",
         "com.valofe.android.vfun",
         "com.xlgames.mldg.live",
-        "com.qookkagames.samgukji.gp.global"
+        "com.qookkagames.samgukji.gp.global",
+        "com.tracerofficial",
+        "co.shopney.inkedgoddesscreations",
+        "com.meowwolf.androidapp",
+        "io.tillfinancial.till",
+        "co.shopney.upnyc",
+        "com.ecotrak.techtrak2",
+        "com.ecotrak.etm2",
+        "com.convertify.eathlon",
+        "com.bettermeal.android.nutrition.caloriecounter",
+        "com.tenderco.tender",
+        "com.smappee.app",
+        "pp.cissp",
+        "com.app.mamori",
+        "co.tapcart.app.id_ofoi4cplGT",
+        "com.maximetorgue.icebreakers"
     ],
     "used_keywords": [
         "finance",
@@ -35467,6 +35538,18 @@
         "Marauder+Tech+Games",
         "6711335536439627375",
         "4980776757814896186",
-        "5072167277340167087"
+        "5072167277340167087",
+        "Gravity+Ltd",
+        "Inked+Goddess+Creations",
+        "Meow+Wolf",
+        "Till+Financial",
+        "UP+NYC",
+        "7678714617697560683",
+        "Corpore+Sano+srl",
+        "tendercare",
+        "Smappee",
+        "Mamori+Foods+Ltd.",
+        "Renegade+Products+USA",
+        "warthog2603"
     ]
 }
