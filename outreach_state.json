@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-11-29",
-        "sent_today": 3
+        "sent_today": 7
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8009,9 +8009,9 @@
             "app_name": "OKMusician",
             "package": "com.okukulele.android",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-11-29T10:26:15.598390"
         },
         "support@dwellspring.io": {
             "app_name": "Dwellspring",
@@ -8497,24 +8497,24 @@
             "app_name": "Legend of Witch",
             "package": "com.dreamplay.legendofwitch.google",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T10:26:15.598390",
             "followup_sent_at": null
         },
         "megamon.support@gmail.com": {
             "app_name": "Big Guy",
             "package": "com.ellagames.bigguy",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T10:26:15.598390",
             "followup_sent_at": null
         },
         "service@tthgame.com": {
             "app_name": "Arcane Clash\uff1aFrost War",
             "package": "com.global.acslg",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T10:26:15.598390",
             "followup_sent_at": null
         }
     },
