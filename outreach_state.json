@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-11-28",
-        "sent_today": 16
+        "last_run_date": "2026-11-29",
+        "sent_today": 3
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8001,9 +8001,9 @@
             "app_name": "WATERROWER Connect",
             "package": "com.label305.waterrower",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-11-29T02:05:46.544100"
         },
         "okukulele01@gmail.com": {
             "app_name": "OKMusician",
@@ -8481,16 +8481,16 @@
             "app_name": "Harpagia",
             "package": "com.harpagia",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T02:05:46.544100",
             "followup_sent_at": null
         },
         "howlmoongame@gmail.com": {
             "app_name": "Myth Legends",
             "package": "com.hxshz.coin",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-11-29T02:05:46.544100",
             "followup_sent_at": null
         },
         "care@dreamplaygames.co.kr": {
