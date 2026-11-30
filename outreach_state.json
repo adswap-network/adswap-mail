@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-11-30",
-        "sent_today": 2
+        "sent_today": 5
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8049,25 +8049,25 @@
             "app_name": "The Meek Boutique",
             "package": "co.shopney.themeekboutique",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-11-30T11:38:28.353831"
         },
         "hello@numeo.ai": {
             "app_name": "Numeo AI Dispatch",
             "package": "com.numeo.spot.staging",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-11-30T11:38:28.353831"
         },
         "info@cantaconjess.tv": {
             "app_name": "Canta Con Jess",
             "package": "com.cantaconjess",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-11-30T11:38:28.353831"
         },
         "help@abcfitness.com": {
             "app_name": "MPower Fit",
@@ -28616,7 +28616,43 @@
         "pp.cissp",
         "com.app.mamori",
         "co.tapcart.app.id_ofoi4cplGT",
-        "com.maximetorgue.icebreakers"
+        "com.maximetorgue.icebreakers",
+        "com.fsn.nds",
+        "com.fsn.nykaa",
+        "com.fsn.nykaa.man",
+        "com.yoox",
+        "com.poqstudio.app.platform.boohoo",
+        "com.theiconic.android",
+        "com.unouno.easytaoandroid",
+        "com.victoriassecret.pinknation",
+        "com.booztlet",
+        "com.basspro.bassprocommerce",
+        "com.cabelas.commerce",
+        "com.actionheat.redhead.basspro",
+        "com.cabelas.trailcam",
+        "com.greencopper.bassproworldfishingfair",
+        "io.tep.bigcedar",
+        "com.levistrauss.customer",
+        "dsgui.android",
+        "cc.bubble.glam",
+        "com.sweetmagic.match3.puzzlegame",
+        "money.budget.planner.tracker",
+        "trust.caller.spam.detector",
+        "free.step.counter",
+        "com.calarie.counter.ai",
+        "loseweight.weightloss.homeworkoutt",
+        "moneytracker.expensetracker.budgetplanner.spendingtracker",
+        "invoice.invoicemaker.estimatemaker.billingapp",
+        "qrcodegenerator.qrcreator.qrmaker.createqrcode",
+        "barcodegenerator.barcodecreator.barcodemaker.barcodescanner",
+        "hourspal.hourstracker.timetracker.workhourstracker",
+        "com.fithabit.homeworkout.fitness.weightloss",
+        "com.smartlauncher.phone.theme",
+        "com.arrowpuzzle.arrow.puzzle.game",
+        "com.phone.contacts.dialer.call",
+        "com.vshot.videoeditor",
+        "com.bandhan.matrimonyapp",
+        "com.moving_picture.photomotion"
     ],
     "used_keywords": [
         "finance",
@@ -35550,6 +35586,19 @@
         "Smappee",
         "Mamori+Foods+Ltd.",
         "Renegade+Products+USA",
-        "warthog2603"
+        "warthog2603",
+        "7268060619270196997",
+        "YOOX+S.p.A.",
+        "boohoo.com",
+        "THE+ICONIC",
+        "Developer-3B",
+        "Victoria's+Secret+Mobile+App",
+        "Boozt+Group",
+        "Bass+Pro+Shops",
+        "Levi's+Mobile+App",
+        "DICK'S+Sporting+Goods",
+        "5512559553639649028",
+        "4626225608014895570",
+        "DevGen+Ai+Inc."
     ]
 }
