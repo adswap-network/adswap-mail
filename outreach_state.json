@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-01",
-        "sent_today": 4
+        "sent_today": 15
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8081,33 +8081,33 @@
             "app_name": "Clim8",
             "package": "com.myclim8.clim8",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-01T19:20:30.496017"
         },
         "support@infobric.se": {
             "app_name": "Infobric Field",
             "package": "com.buildsafe.app",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-01T19:20:30.496017"
         },
         "hello@studypod.app": {
             "app_name": "StudyPod",
             "package": "app.myflashcards.myflashcards",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-24T21:13:06.947019",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-01T19:20:30.496017"
         },
         "appcreator1656@gmail.com": {
             "app_name": "PlotTripLine",
             "package": "com.travelplanner.plotline",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-25T04:17:15.403372",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-01T19:20:30.496017"
         },
         "tech@mobeforlife.com": {
             "app_name": "MOBE Health Guide",
@@ -8601,56 +8601,56 @@
             "app_name": "Clever 4Ever",
             "package": "de.brettspielwelt.clever4ever",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-01T19:20:30.496017",
             "followup_sent_at": null
         },
         "support@nomadgames.co.uk": {
             "app_name": "Talisman",
             "package": "com.nomadgames.talismanchronicles",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-01T19:20:30.496017",
             "followup_sent_at": null
         },
         "support@oneupplustrust.com": {
             "app_name": "Deliverance & Reign",
             "package": "com.OneUpPlus.Deliverance",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-01T19:20:30.496017",
             "followup_sent_at": null
         },
         "info@digidiced.com": {
             "app_name": "Stockpile",
             "package": "com.digidiced.sxprelease",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-01T19:20:30.496017",
             "followup_sent_at": null
         },
         "support@overmobile.ru": {
             "app_name": "Magic World Match-3 RPG",
             "package": "com.overmobile.mworld.global",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-01T19:20:30.496017",
             "followup_sent_at": null
         },
         "slothwerks@meteorfall-game.com": {
             "app_name": "Meteorfall",
             "package": "com.slothwerks.bramble",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-01T19:20:30.496017",
             "followup_sent_at": null
         },
         "spidernestgames@gmail.com": {
             "app_name": "Vault of the Void",
             "package": "com.vaultofthevoid.androidfull",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-01T19:20:30.496017",
             "followup_sent_at": null
         },
         "info@templegatesgames.com": {
