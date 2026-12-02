@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-01",
-        "sent_today": 15
+        "last_run_date": "2026-12-02",
+        "sent_today": 8
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8113,25 +8113,25 @@
             "app_name": "MOBE Health Guide",
             "package": "com.mobeforlife.healthguide",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-25T04:17:15.403372",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-02T16:08:21.376801"
         },
         "support@levelshealth.com": {
             "app_name": "Levels",
             "package": "com.levelshealth",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-25T15:37:43.016585",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-02T16:08:21.376801"
         },
         "languageclubforkids@gmail.com": {
             "app_name": "FlashCards for kids",
             "package": "com.kidslanguageclub.flashcardsforkids",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-25T15:37:43.016585",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-02T16:08:21.376801"
         },
         "readaboo@uova.fi": {
             "app_name": "Readaboo",
@@ -8657,40 +8657,40 @@
             "app_name": "Race for the Galaxy",
             "package": "com.templegatesgames.RaceAndroid",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-02T16:08:21.376801",
             "followup_sent_at": null
         },
         "support@darkinertia.com": {
             "app_name": "Age of Rivals",
             "package": "com.robotogames.ageofrivals",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-02T16:08:21.376801",
             "followup_sent_at": null
         },
         "witz@loudsrl.com": {
             "app_name": "WITZ Trivia Quiz with Friends",
             "package": "com.loudsrl.witz",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-02T16:08:21.376801",
             "followup_sent_at": null
         },
         "math-ascension@pestorosso.com": {
             "app_name": "Math Ascension",
             "package": "com.pestorosso.mathascension",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-02T16:08:21.376801",
             "followup_sent_at": null
         },
         "amtg590@gmail.com": {
             "app_name": "Quizly",
             "package": "com.upscale.quizly",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-02T16:08:21.376801",
             "followup_sent_at": null
         },
         "n.lehovetzki@gmail.com": {
