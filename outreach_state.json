@@ -1,7 +1,7 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-02",
+        "last_run_date": "2026-12-03",
         "sent_today": 8
     },
     "leads": {
@@ -8137,25 +8137,25 @@
             "app_name": "Readaboo",
             "package": "com.uova.readaboo",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-25T15:37:43.016585",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-03T18:11:38.785249"
         },
         "support@quilia.com": {
             "app_name": "Quilia",
             "package": "com.recordsystem.app",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-25T15:37:43.016585",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-03T18:11:38.785249"
         },
         "dev@kokotree.com": {
             "app_name": "Kokotree",
             "package": "com.kokotree",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-26T00:22:41.547636",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-03T18:11:38.785249"
         },
         "info@lulosaurio.com": {
             "app_name": "Lulosaurio",
@@ -8697,21 +8697,45 @@
             "app_name": "Queens Battle",
             "package": "fr.lehovetzki.queens_battle",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-03T18:11:38.785249",
             "followup_sent_at": null
         },
         "sharpquizapp@gmail.com": {
             "app_name": "Sharp Quiz",
             "package": "com.sharpquiz",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-03T18:11:38.785249",
             "followup_sent_at": null
         },
         "support@eggheadgames.com": {
             "app_name": "Acrostic Crossword Puzzles",
             "package": "agamz.acrostics",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-03T18:11:38.785249",
+            "followup_sent_at": null
+        },
+        "support@flylog.io": {
+            "app_name": "FLYLOG.io",
+            "package": "com.flylogio",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-03T18:11:38.785249",
+            "followup_sent_at": null
+        },
+        "support@cardata.co": {
+            "app_name": "Cardata Mobile",
+            "package": "miroute.cardata.consultants",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-03T18:11:38.785249",
+            "followup_sent_at": null
+        },
+        "support@armcare.com": {
+            "app_name": "Arm Care",
+            "package": "com.soluntech.armcare",
             "source": "google_play",
             "status": "PENDING",
             "first_sent_at": null,
@@ -28965,7 +28989,13 @@
         "com.frostypop.flipspell",
         "com.frostypop.flipspellfree",
         "com.frostypop.bigtimesports",
-        "agamz.acrostics"
+        "agamz.acrostics",
+        "workout.progression.lite",
+        "coin.io",
+        "com.flylogio",
+        "miroute.cardata.consultants",
+        "com.soluntech.armcare",
+        "org.broward.fllandroid"
     ],
     "used_keywords": [
         "finance",
@@ -29018,7 +29048,14 @@
         "step counter offline pedometer",
         "home workout no equipment",
         "anonymous chat local",
-        "icebreaker questions app"
+        "icebreaker questions app",
+        "couple calendar shared",
+        "flashcards maker study",
+        "learn vocabulary daily",
+        "rss reader minimalist fast",
+        "daily journal secret",
+        "workout logger gym",
+        "time blocker schedule"
     ],
     "scanned_developers": [
         "DecusPro",
@@ -35950,6 +35987,11 @@
         "Cliqpod+S.L.",
         "8356607472459863667",
         "Neworld+Games",
-        "8905223606155014113"
+        "8905223606155014113",
+        "4746622660500196871",
+        "FLYLOG.io",
+        "Cardata",
+        "ArmCare.com",
+        "FLL+Airport"
     ]
 }
