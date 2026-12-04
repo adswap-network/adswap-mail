@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-04",
-        "sent_today": 4
+        "sent_today": 12
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8169,39 +8169,39 @@
             "app_name": "EASY peasy",
             "package": "de.wonderkind.school.dictate",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-26T09:32:24.540920",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-04T19:05:45.627887"
         },
         "hallo@ottonova.de": {
             "app_name": "ottonova",
             "package": "de.ottonova.mobile",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-26T09:32:24.540920",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-04T19:05:45.627887"
         },
         "support@platoshealth.com": {
             "app_name": "Platos Health",
             "package": "com.platoshealth.zest",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-26T09:32:24.540920",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-04T19:05:45.627887"
         },
         "info@pixikidzone.com": {
             "app_name": "PixiLearn",
             "package": "com.studioflash.pixikidzone.pixilearnru",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-26T19:37:48.799510",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-04T19:05:45.627887"
         },
         "contact@potico.co.th": {
             "app_name": "Potico",
             "package": "com.potico.sea",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "REPLIED",
             "first_sent_at": "2026-11-26T19:37:48.799510",
             "followup_sent_at": null
         },
@@ -8761,32 +8761,32 @@
             "app_name": "StudyTrack",
             "package": "com.deepakdhanoliya9131.StudyTrack",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-04T19:05:45.627887",
             "followup_sent_at": null
         },
         "hutkutter@gmail.com": {
             "app_name": "Keep Notes",
             "package": "com.hutstacks.keepnote",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-04T19:05:45.627887",
             "followup_sent_at": null
         },
         "support@mindbook.space": {
             "app_name": "Mindbook",
             "package": "com.melihcandemir.mindbook",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-04T19:05:45.627887",
             "followup_sent_at": null
         },
         "kcr0976@gmail.com": {
             "app_name": "Finch",
             "package": "com.xinran.finch",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-04T19:05:45.627887",
             "followup_sent_at": null
         }
     },
@@ -29171,7 +29171,19 @@
         "com.amobi.qr.code.scanner",
         "com.amobilab.lockit.timer.applock",
         "com.amobi.music.player",
-        "com.ez.ai.chatbot"
+        "com.ez.ai.chatbot",
+        "com.sofish.soeasytile.gp",
+        "com.minimalisttodolist.pleasebethelastrecyclerview",
+        "com.claudivan.agendadoestudanteplus",
+        "com.rauscha.apps.timesheet",
+        "com.ozeito.pomotimer",
+        "com.ozeito.notemind",
+        "com.farooq.waterreminderpro",
+        "com.ozeito.nfctapspro",
+        "com.productivity.pomodorotimer",
+        "com.ozeito.nfctaps",
+        "com.ozeito.firetv.remote",
+        "app.fabnatalie.calendar"
     ],
     "used_keywords": [
         "finance",
@@ -36218,6 +36230,11 @@
         "8085349096672400693",
         "7367381509148805197",
         "My+Tasks",
-        "6258047289938946109"
+        "6258047289938946109",
+        "darkBlueLemon",
+        "Bytes+Bea",
+        "5679862747927242348",
+        "5890289935464161840",
+        "iFrost+AI"
     ]
 }
