@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-05",
-        "sent_today": 2
+        "sent_today": 5
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8217,9 +8217,9 @@
             "app_name": "Color Block Out",
             "package": "com.block.blast.conbo.puzzle.free.crush.juggle",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-26T19:37:48.799510",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-05T10:44:11.907887"
         },
         "support@melissawoodhealth.com": {
             "app_name": "MWH",
@@ -8801,16 +8801,16 @@
             "app_name": "Retro Fighters",
             "package": "com.retrofighters.streetfury",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-05T10:44:11.907887",
             "followup_sent_at": null
         },
         "gigasonet.contact@gmail.com": {
             "app_name": "Randoms",
             "package": "com.gigasonet.randomschat",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-05T10:44:11.907887",
             "followup_sent_at": null
         }
     },
