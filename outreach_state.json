@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-06",
-        "sent_today": 7
+        "sent_today": 15
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8313,57 +8313,57 @@
             "app_name": "Tiny Auto Knights",
             "package": "com.mumpitzgames.tinyautoknights",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T19:17:05.523693"
         },
         "customercare.digital@horribleguild.com": {
             "app_name": "Railroad Ink Challenge",
             "package": "com.horriblegames.railroadink",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T19:17:05.523693"
         },
         "contact@2dboy.com": {
             "app_name": "World of Goo 2",
             "package": "com.twodboy.wog2",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T19:17:05.523693"
         },
         "peacedeath.cc@gmail.com": {
             "app_name": "WHO IS AWESOME",
             "package": "com.azamatika.whoisawesome",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T19:17:05.523693"
         },
         "info@mokamera.com": {
             "app_name": "Moka Mera Lingua",
             "package": "com.mokamera.mokameralingua",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T19:17:05.523693"
         },
         "support@potipoti.studio": {
             "app_name": "Is This Seat Taken?",
             "package": "com.PotiPoti.IsThisSeatTaken",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T19:17:05.523693"
         },
         "beke.p.pb@gmail.com": {
             "app_name": "Trillionaire",
             "package": "com.bekpagames.trillionaire",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T19:17:05.523693"
         },
         "support@zachtronics.com": {
             "app_name": "Zachtronics Solitaire",
@@ -8851,6 +8851,14 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-06T10:24:54.542669",
+            "followup_sent_at": null
+        },
+        "digitalsupport@egym.de": {
+            "app_name": "Fitness Gym",
+            "package": "com.netpulse.mobile.fitnessgymfreiburg",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-06T19:17:05.523693",
             "followup_sent_at": null
         }
     },
@@ -29413,7 +29421,28 @@
         "com.appswing.qr.barcodescanner.barcodereader",
         "com.redskylabs.goodmorning",
         "com.pregnancyrecipes",
-        "media.music.mp3player.musicplayer"
+        "media.music.mp3player.musicplayer",
+        "com.needanytool.homeworkout",
+        "com.needanytool.studyai",
+        "com.icorpgames.pingpong",
+        "com.needanytool.aienglishtutor",
+        "com.needanytool.calorietracker",
+        "com.needanytool.aipassportphotomaker",
+        "com.needanytool.unitconvertertoolkit",
+        "org.worldrugby.sevens",
+        "com.fitlefy.fitlefy",
+        "com.netpulse.mobile.fitnessgymfreiburg",
+        "za.co.idealsolution.switch_world_rugby_android",
+        "rugby.world.aflscore",
+        "com.worldrugby.scrm",
+        "com.worldrugby.main",
+        "org.worldrugby.lawsofrugby",
+        "com.netpulse.mobile.netpulsefitness",
+        "com.netpulse.mobile.retro",
+        "com.netpulse.mobile.lasvegasathleticclubs",
+        "com.netpulse.mobile.crymca",
+        "com.netpulse.mobile.ymcaofsiliconvalley",
+        "com.netpulse.mobile.firstcoastymca"
     ],
     "used_keywords": [
         "finance",
@@ -36506,6 +36535,10 @@
         "8774804613087723819",
         "Evacorp",
         "4930003119100022083",
-        "7817355175054794518"
+        "7817355175054794518",
+        "Need+Any+Tool",
+        "7109685355527668134",
+        "Fitlefy+LLC",
+        "5753908859118848912"
     ]
 }
