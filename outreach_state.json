@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-06",
-        "sent_today": 3
+        "sent_today": 7
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8305,9 +8305,9 @@
             "app_name": "Mushroom 11",
             "package": "com.untame.mushroom11",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T10:24:54.542669"
         },
         "contact@mumpitzgames.com": {
             "app_name": "Tiny Auto Knights",
@@ -8827,6 +8827,30 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-05T19:15:59.900553",
+            "followup_sent_at": null
+        },
+        "contact@qdan.co.jp": {
+            "app_name": "ExpMap",
+            "package": "com.qdanapps.expmap",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-06T10:24:54.542669",
+            "followup_sent_at": null
+        },
+        "help@helpscout.com": {
+            "app_name": "Help Scout",
+            "package": "net.helpscout.android",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-06T10:24:54.542669",
+            "followup_sent_at": null
+        },
+        "gmanlabsdev@gmail.com": {
+            "app_name": "Daily Astrology",
+            "package": "com.vedicastrology",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-06T10:24:54.542669",
             "followup_sent_at": null
         }
     },
@@ -29334,7 +29358,62 @@
         "com.appsoverflowdev.facts",
         "com.appsoverflowdev.brewly",
         "com.appsoverflowdev.salarycalc",
-        "com.appsoverflowdev.reverseaudio"
+        "com.appsoverflowdev.reverseaudio",
+        "com.qdanapps.expmap",
+        "com.qdanapps.playpuzzles",
+        "com.qdanapps.partyat",
+        "com.yurugames.kurondo",
+        "com.yurugames.ogirishin",
+        "com.yurugames.sanposhin",
+        "com.yurugames.himatsubushin",
+        "com.expense.tracker.budget.planner.money.manager",
+        "net.helpscout.android",
+        "com.vedicastrology",
+        "com.asanarebel.perfectdayplanner",
+        "com.gman.vastufy",
+        "com.gman.timelineastrology",
+        "com.gman.panchang",
+        "com.gmanlabs.prajnayoga",
+        "yes.meditation.tracker.android",
+        "com.artofliving.intuitionprocess",
+        "net.psychicbook.app",
+        "ai.zerobillion.booktok",
+        "com.fictionpress.fanfiction",
+        "ai.zerobillion.convo",
+        "ai.zerocode.app",
+        "com.topjob.marketplace",
+        "ai.zerobillion.accentgpt",
+        "ai.zerobillion.pdftutor",
+        "ai.zerobillion.verse",
+        "ru.mybook",
+        "com.google.android.accessibility.reader",
+        "ak.alizandro.smartaudiobookplayer",
+        "com.podurama.podcast",
+        "another.music.player",
+        "com.simplecityapps.shuttle.podcasts",
+        "com.simplecityapps.shuttle",
+        "com.simplecity.muzei.music",
+        "com.simplecity.amp_pro",
+        "com.nomad88.nomadmusic",
+        "com.simplemobiletools.musicplayer",
+        "com.idagio.app",
+        "org.player",
+        "com.nomad88.wingframe.survivors",
+        "fastingtracker.intermittent.fasting.heyfast",
+        "com.nomad88.docscanner",
+        "com.music.player.simple",
+        "gtuber.video.music.adblock.tube",
+        "kid.tracker.family.gps.locator.app",
+        "homework.exams.ai.solver.helper",
+        "sharefiles.sharemusic.shareapps.filesharing.com",
+        "weather.forecast.climat.alerts.radar",
+        "pedometer.step.counter.activity.tracker.calorie.burner",
+        "com.shaiban.audioplayer.mplayer",
+        "com.mediamushroom.copymydata",
+        "com.appswing.qr.barcodescanner.barcodereader",
+        "com.redskylabs.goodmorning",
+        "com.pregnancyrecipes",
+        "media.music.mp3player.musicplayer"
     ],
     "used_keywords": [
         "finance",
@@ -36412,6 +36491,21 @@
         "Hi+Mama+Inc.",
         "6031956315663692361",
         "Understood+for+All,+Inc.",
-        "AppsOverflow+LLC"
+        "AppsOverflow+LLC",
+        "8375338887048603087",
+        "SAMSHAR+BEHAM+BINTI+HABIBU+MOHAMED",
+        "Help+Scout",
+        "4654955870103314230",
+        "9118316050715628235",
+        "Zero+Billion,+Inc.",
+        "FictionPress",
+        "Litres+Operations",
+        "Smart+Audio+Books+Software",
+        "SimpleCity",
+        "6606811487040150138",
+        "8774804613087723819",
+        "Evacorp",
+        "4930003119100022083",
+        "7817355175054794518"
     ]
 }
