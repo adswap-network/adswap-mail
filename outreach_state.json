@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-05",
-        "sent_today": 14
+        "last_run_date": "2026-12-06",
+        "sent_today": 3
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8281,25 +8281,25 @@
             "app_name": "Hyper Light Drifter",
             "package": "com.abylight.HyperLightDrifter",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T01:41:44.438080"
         },
         "sean@windowsgames.co.uk": {
             "app_name": "Slay",
             "package": "com.windowsgames.slay",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T01:41:44.438080"
         },
         "support@headupgames.com": {
             "app_name": "The Inner World",
             "package": "com.headupgames.theinnerworld2",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-06T01:41:44.438080"
         },
         "info@untame.com": {
             "app_name": "Mushroom 11",
@@ -29327,7 +29327,14 @@
         "com.appslab.watchfaces.marketplace",
         "com.appslab.glass.widgets",
         "com.appslab.liquidglass.widgets",
-        "com.appslab.weatherland.wallpaper"
+        "com.appslab.weatherland.wallpaper",
+        "com.appsoverflowdev.ihaveneverever",
+        "com.appsoverflowdev.e6b",
+        "com.appsoverflowdev.whosmostlikelyto",
+        "com.appsoverflowdev.facts",
+        "com.appsoverflowdev.brewly",
+        "com.appsoverflowdev.salarycalc",
+        "com.appsoverflowdev.reverseaudio"
     ],
     "used_keywords": [
         "finance",
@@ -36404,6 +36411,7 @@
         "ReleCompany",
         "Hi+Mama+Inc.",
         "6031956315663692361",
-        "Understood+for+All,+Inc."
+        "Understood+for+All,+Inc.",
+        "AppsOverflow+LLC"
     ]
 }
