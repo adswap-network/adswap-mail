@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-07",
-        "sent_today": 4
+        "sent_today": 9
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8377,17 +8377,17 @@
             "app_name": "Secret Daily Diary",
             "package": "com.secretdiary.journal",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-27T21:58:26.663929",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-07T11:35:39.982197"
         },
         "info@meermin.es": {
             "app_name": "Meermin Shoes US",
             "package": "co.tapcart.app.id_TxHsJ1GA0B",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T13:00:30.681753",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-07T11:35:39.982197"
         },
         "colordefense@mcpeppergames.com": {
             "app_name": "Color Defense",
@@ -8889,24 +8889,24 @@
             "app_name": "Oxycise! Zero-Impact Fitness",
             "package": "tv.uscreen.oxycise",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-07T11:35:39.982197",
             "followup_sent_at": null
         },
         "operation@endurra.co": {
             "app_name": "NewsCvg",
             "package": "ai.growth.zipped",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-07T11:35:39.982197",
             "followup_sent_at": null
         },
         "adam@efficienthomessl.email": {
             "app_name": "Easy Rider Tenerife",
             "package": "com.easyrider.tenerife",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-07T11:35:39.982197",
             "followup_sent_at": null
         },
         "contact@meteopace.com": {
