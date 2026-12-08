@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-08",
-        "sent_today": 4
+        "sent_today": 10
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8401,17 +8401,17 @@
             "app_name": "Food Fight TD",
             "package": "com.innogames.earlydefenderspve",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-08T13:14:55.794749"
         },
         "hecs@droidhang.com": {
             "app_name": "Cell Defense",
             "package": "com.droidhang.td.android.google",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-08T13:14:55.794749"
         },
         "info@daimaoo.com": {
             "app_name": "Sengoku Bushido",
@@ -8937,32 +8937,32 @@
             "app_name": "Tabler",
             "package": "com.nxtlvl.tabler",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-08T13:14:55.794749",
             "followup_sent_at": null
         },
         "thenourisha@gmail.com": {
             "app_name": "Nourisha",
             "package": "com.eatnourisha.app",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-08T13:14:55.794749",
             "followup_sent_at": null
         },
         "support@beautysociety.com": {
             "app_name": "Beauty Society",
             "package": "com.beautysociety.shop.android",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-08T13:14:55.794749",
             "followup_sent_at": null
         },
         "hello@daily-harvest.com": {
             "app_name": "Daily Harvest",
             "package": "com.dailyharvest.android",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-08T13:14:55.794749",
             "followup_sent_at": null
         },
         "dev@synkedup.com": {
