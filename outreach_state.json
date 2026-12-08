@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-07",
-        "sent_today": 9
+        "last_run_date": "2026-12-08",
+        "sent_today": 4
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8393,9 +8393,9 @@
             "app_name": "Color Defense",
             "package": "com.mcpeppergames.ColorDefensePremium2",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-08T02:02:24.532042"
         },
         "contact@neox.games": {
             "app_name": "Food Fight TD",
@@ -8913,24 +8913,24 @@
             "app_name": "MeteoPace",
             "package": "com.raceweather.app",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-08T02:02:24.532042",
             "followup_sent_at": null
         },
         "acepdgapp@gmail.com": {
             "app_name": "Ace PDG+SJT 2026 USAF PFE Prep",
             "package": "com.acepdgapp",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-08T02:02:24.532042",
             "followup_sent_at": null
         },
         "support@emaldo.com": {
             "app_name": "Emaldo",
             "package": "com.hps.emaldo",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-08T02:02:24.532042",
             "followup_sent_at": null
         },
         "hello@tablerapp.com": {
