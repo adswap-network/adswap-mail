@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-09",
-        "sent_today": 3
+        "sent_today": 6
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8425,9 +8425,9 @@
             "app_name": "Eyedventure",
             "package": "games.hoba.eyedventure",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-09T11:27:04.170411"
         },
         "contact@dtacraft.com": {
             "app_name": "Deadhand Protocol",
@@ -8985,16 +8985,16 @@
             "app_name": "Caden Lane",
             "package": "co.tapcart.app.id_bM1Y4OZTm0",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-09T11:27:04.170411",
             "followup_sent_at": null
         },
         "hi@citronapp.co": {
             "app_name": "Citron",
             "package": "co.citronapp.citron",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-09T11:27:04.170411",
             "followup_sent_at": null
         },
         "hello@ridesum.se": {
