@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-08",
-        "sent_today": 10
+        "last_run_date": "2026-12-09",
+        "sent_today": 3
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8417,9 +8417,9 @@
             "app_name": "Sengoku Bushido",
             "package": "com.daimaoo.sengokuna",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-09T00:10:07.352149"
         },
         "contact@hoba.games": {
             "app_name": "Eyedventure",
@@ -8969,16 +8969,16 @@
             "app_name": "SynkedUP",
             "package": "com.tussey.synkedup",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-09T00:10:07.352149",
             "followup_sent_at": null
         },
         "support@dognote.app": {
             "app_name": "DogNote",
             "package": "app.dognote",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-09T00:10:07.352149",
             "followup_sent_at": null
         },
         "orders@cadenlane.com": {
