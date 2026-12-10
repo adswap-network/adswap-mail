@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-10",
-        "sent_today": 4
+        "sent_today": 11
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8441,17 +8441,17 @@
             "app_name": "Marble Age",
             "package": "com.clarusvictoria.maremaster",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-10T18:15:58.292517"
         },
         "support@pressforwardgames.com": {
             "app_name": "Cardio Quest",
             "package": "com.pressforwardgames.cardioquest",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-10T18:15:58.292517"
         },
         "support@boss-fighters-qr.com": {
             "app_name": "Boss Fighters QR",
@@ -9025,13 +9025,45 @@
             "app_name": "Money Manager",
             "package": "com.officialbrain.money_manager",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-10T18:15:58.292517",
             "followup_sent_at": null
         },
         "leonardomondaine@gmail.com": {
             "app_name": "Nimo",
             "package": "com.leonardomondaine.nimo",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-10T18:15:58.292517",
+            "followup_sent_at": null
+        },
+        "support@unomage.com": {
+            "app_name": "Weekly",
+            "package": "com.unomage.weekly",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-10T18:15:58.292517",
+            "followup_sent_at": null
+        },
+        "contact@sobotlar.com": {
+            "app_name": "Meet SO",
+            "package": "az.chatmeet.app",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-10T18:15:58.292517",
+            "followup_sent_at": null
+        },
+        "support@freshcleantees.com": {
+            "app_name": "Fresh Clean Tees",
+            "package": "co.tapcart.app.id_enRbOPt2CH",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-10T18:15:58.292517",
+            "followup_sent_at": null
+        },
+        "info@gleanapp.com": {
+            "app_name": "Glean App",
+            "package": "com.glean.prod.android",
             "source": "google_play",
             "status": "PENDING",
             "first_sent_at": null,
@@ -29782,7 +29814,30 @@
         "daily.diary.journal.diarywithlock.secretdiary.mood",
         "com.videodownloader.storysaver.app",
         "in.k_nesar.vinsta",
-        "com.knesarcreation.playbeat"
+        "com.knesarcreation.playbeat",
+        "com.lic.customer.superapp",
+        "com.unomage.weekly",
+        "io.hometasker.android",
+        "az.chatmeet.app",
+        "az.speedometerso.app",
+        "az.mafiaso.app",
+        "co.tapcart.app.id_enRbOPt2CH",
+        "com.glean.prod.android",
+        "com.zombiegames.shooting.gun.dead",
+        "com.happy.hospital.frenzy.mania.asmr.sim",
+        "com.dead.force.zombie",
+        "com.ugi.zombierace.survival",
+        "com.ugi.supermarket.smash",
+        "com.ugi.cozytilesort",
+        "com.ugi.puzzle.unravel",
+        "com.ugi.simple.rpg",
+        "com.ugi.puzzle.solitaire",
+        "com.ugi.puzzle.cards",
+        "com.ZombieIdleDefenseChair",
+        "com.bfftest.quizforfriends",
+        "cool.imho.sharechatconnect.android",
+        "com.bff.friendshiptest",
+        "com.textadviser.cards"
     ],
     "used_keywords": [
         "finance",
@@ -36964,6 +37019,16 @@
         "Official+Brain",
         "Sober+Steps+Inc.",
         "Leonardo+Mondaine",
-        "8044345640603196898"
+        "8044345640603196898",
+        "LIFE+INSURANCE+CORPORATION+OF+INDIA",
+        "Unomage",
+        "HOME+TASKER+-+CLEANING+SCHEDULE+ORGANIZER+LTD",
+        "6083174329522384159",
+        "Fresh+Clean+Threads",
+        "Glean+App",
+        "7384783853297951808",
+        "8934999017506609168",
+        "8661638097305356873",
+        "6460476943886726066"
     ]
 }
