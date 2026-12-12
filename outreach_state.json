@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-12",
-        "sent_today": 3
+        "sent_today": 14
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8473,89 +8473,89 @@
             "app_name": "AUDIOPLAY",
             "package": "au.com.audioplay",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "kayelleapps@gmail.com": {
             "app_name": "Harpagia",
             "package": "com.harpagia",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T02:05:46.544100",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "howlmoongame@gmail.com": {
             "app_name": "Myth Legends",
             "package": "com.hxshz.coin",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T02:05:46.544100",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "care@dreamplaygames.co.kr": {
             "app_name": "Legend of Witch",
             "package": "com.dreamplay.legendofwitch.google",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T10:26:15.598390",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "megamon.support@gmail.com": {
             "app_name": "Big Guy",
             "package": "com.ellagames.bigguy",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T10:26:15.598390",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "service@tthgame.com": {
             "app_name": "Arcane Clash\uff1aFrost War",
             "package": "com.global.acslg",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T10:26:15.598390",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "support@inkedgoddesscreations.com": {
             "app_name": "Inked Goddess Creations",
             "package": "co.shopney.inkedgoddesscreations",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T19:15:12.935943",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "runpoint@gmail.com": {
             "app_name": "UP NYC",
             "package": "co.shopney.upnyc",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T19:15:12.935943",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "support@ecotrak.com": {
             "app_name": "Ecotrak Techs",
             "package": "com.ecotrak.techtrak2",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T19:15:12.935943",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "info@eathlon.it": {
             "app_name": "Eathlon",
             "package": "com.convertify.eathlon",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T19:15:12.935943",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "hello@trytendercare.com": {
             "app_name": "tendercare",
             "package": "com.tenderco.tender",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T19:15:12.935943",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T19:40:54.939410"
         },
         "hello@mamorifoods.com": {
             "app_name": "Mamori Foods",
@@ -29989,7 +29989,24 @@
         "com.dmv.test.permit.practice",
         "com.yoganidra.meditation.sleep",
         "com.charisma.social.skills",
-        "com.fitnesslogbook.app"
+        "com.fitnesslogbook.app",
+        "fitness.home.workout.weight.loss",
+        "com.preguntasincomodas",
+        "com.footballcupgame",
+        "com.dinerorapido",
+        "com.queedadtiene",
+        "com.quefueprimero",
+        "com.preguntasparaganardinero",
+        "com.recetasparabajardepeso",
+        "com.learnenglishwordsapp",
+        "com.learn.common.european.portuguese.vocabulary.words.learning.phrases",
+        "com.learn.common.bulgarian.vocabulary.words.learning.phrases",
+        "com.learn.common.vietnamese.vocabulary.words.learning.phrases",
+        "com.learn.common.filipino.vocabulary.words.learning.phrases",
+        "com.learn.common.icelandic.vocabulary.words.learning.phrases",
+        "com.learn.common.hebrew.vocabulary.words.learning.phrases",
+        "com.mosalingua.defree",
+        "com.smartworkout"
     ],
     "used_keywords": [
         "finance",
@@ -37228,6 +37245,9 @@
         "6009296736134182493",
         "Passion+Fruit+Joy",
         "Light+Touch+Pixels",
-        "Fitness+Logbook+O%C3%9C"
+        "Fitness+Logbook+O%C3%9C",
+        "Yoapps",
+        "6960406449796335038",
+        "Arkadiusz+Chrab%C4%85szczewski"
     ]
 }
