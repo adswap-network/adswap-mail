@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-11",
-        "sent_today": 4
+        "last_run_date": "2026-12-12",
+        "sent_today": 3
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8465,9 +8465,9 @@
             "app_name": "Gravity Guards",
             "package": "com.icelavarock.GravityGuardians",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-28T20:55:54.180258",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-12T03:24:00.742091"
         },
         "info@audioplay.me": {
             "app_name": "AUDIOPLAY",
@@ -9089,16 +9089,16 @@
             "app_name": "Canvy",
             "package": "com.canvy.app",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-12T03:24:00.742091",
             "followup_sent_at": null
         },
         "alex@fitness-logbook.com": {
             "app_name": "Fitness Logbook",
             "package": "com.fitnesslogbook.app",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-12T03:24:00.742091",
             "followup_sent_at": null
         }
     },
