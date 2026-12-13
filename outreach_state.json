@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-12",
-        "sent_today": 14
+        "last_run_date": "2026-12-13",
+        "sent_today": 5
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8561,33 +8561,33 @@
             "app_name": "Mamori Foods",
             "package": "com.app.mamori",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-29T19:15:12.935943",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-13T08:35:31.657153"
         },
         "cs@renegadeproductsusa.com": {
             "app_name": "Renegade Products USA",
             "package": "co.tapcart.app.id_ofoi4cplGT",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-11-30T01:55:45.017227",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-13T08:35:31.657153"
         },
         "support@misprint.com": {
             "app_name": "Misprint",
             "package": "com.evasbinder.misprintapp",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-01T02:08:36.588362",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-13T08:35:31.657153"
         },
         "support@arkada.fr": {
             "app_name": "Sifflard",
             "package": "com.arkadastudio.sifflard_flutter",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-01T02:08:36.588362",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-13T08:35:31.657153"
         },
         "bugs@beziergames.com": {
             "app_name": "Castles of Mad King Ludwig",
@@ -9099,6 +9099,14 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-12T03:24:00.742091",
+            "followup_sent_at": null
+        },
+        "contact@jcoronado.dev": {
+            "app_name": "Minimal Bitcoin Widget",
+            "package": "com.jcoronado.minimalbitcoinwidget",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-13T08:35:31.657153",
             "followup_sent_at": null
         }
     },
@@ -30006,7 +30014,22 @@
         "com.learn.common.icelandic.vocabulary.words.learning.phrases",
         "com.learn.common.hebrew.vocabulary.words.learning.phrases",
         "com.mosalingua.defree",
-        "com.smartworkout"
+        "com.smartworkout",
+        "com.jcoronado.minimalbitcoinwidget",
+        "com.jcoronado.cafebuddy",
+        "com.tinteractive.rss",
+        "app.feedbro.com",
+        "com.reimeapps.feedlumo",
+        "com.tinteractive.calculator",
+        "com.tinteractive.flashlight",
+        "com.tinteractive.calendar",
+        "com.tinteractive.weather",
+        "com.reimeapps.tilora",
+        "com.reimeapps.riffkeep",
+        "com.reimeapps.numivo",
+        "com.reimeapps.philora",
+        "com.reimeapps.hydrova",
+        "com.reimeapps.fahrtenbuch"
     ],
     "used_keywords": [
         "finance",
@@ -37248,6 +37271,10 @@
         "Fitness+Logbook+O%C3%9C",
         "Yoapps",
         "6960406449796335038",
-        "Arkadiusz+Chrab%C4%85szczewski"
+        "Arkadiusz+Chrab%C4%85szczewski",
+        "7149118947370350208",
+        "6136169893870610405",
+        "Consecutive+Bytes+-+Official",
+        "8320646509753964518"
     ]
 }
