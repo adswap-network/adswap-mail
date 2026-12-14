@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-13",
-        "sent_today": 5
+        "last_run_date": "2026-12-14",
+        "sent_today": 4
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8593,9 +8593,9 @@
             "app_name": "Castles of Mad King Ludwig",
             "package": "com.mobilecastles.castles",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-01T02:08:36.588362",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-14T00:56:36.313290"
         },
         "mellin@brettspielwelt.de": {
             "app_name": "Clever 4Ever",
@@ -9107,6 +9107,30 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-13T08:35:31.657153",
+            "followup_sent_at": null
+        },
+        "contact@mainquest.net": {
+            "app_name": "MainQuest",
+            "package": "com.endspec.mainquest",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-14T00:56:36.313290",
+            "followup_sent_at": null
+        },
+        "support@joinfoxtale.com": {
+            "app_name": "Foxtale",
+            "package": "app.bearable.lumifox",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-14T00:56:36.313290",
+            "followup_sent_at": null
+        },
+        "info@recallcue.com": {
+            "app_name": "RecallCue",
+            "package": "com.recallcue.care",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-14T00:56:36.313290",
             "followup_sent_at": null
         }
     },
@@ -30029,7 +30053,11 @@
         "com.reimeapps.numivo",
         "com.reimeapps.philora",
         "com.reimeapps.hydrova",
-        "com.reimeapps.fahrtenbuch"
+        "com.reimeapps.fahrtenbuch",
+        "com.endspec.mainquest",
+        "app.bearable.lumifox",
+        "com.recallcue.care",
+        "com.bearable"
     ],
     "used_keywords": [
         "finance",
@@ -37275,6 +37303,9 @@
         "7149118947370350208",
         "6136169893870610405",
         "Consecutive+Bytes+-+Official",
-        "8320646509753964518"
+        "8320646509753964518",
+        "EndSpec",
+        "8979963710425634832",
+        "RecallCue"
     ]
 }
