@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-14",
-        "sent_today": 10
+        "last_run_date": "2026-12-15",
+        "sent_today": 6
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8649,17 +8649,17 @@
             "app_name": "Vault of the Void",
             "package": "com.vaultofthevoid.androidfull",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-01T19:20:30.496017",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-15T12:40:55.590246"
         },
         "info@templegatesgames.com": {
             "app_name": "Race for the Galaxy",
             "package": "com.templegatesgames.RaceAndroid",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-02T16:08:21.376801",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-15T12:40:55.590246"
         },
         "support@darkinertia.com": {
             "app_name": "Age of Rivals",
@@ -9131,6 +9131,62 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-14T00:56:36.313290",
+            "followup_sent_at": null
+        },
+        "hello@blockhero.ai": {
+            "app_name": "BlockHero Crypto Portfolio",
+            "package": "ai.blockhero.discovery",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-15T12:40:55.590246",
+            "followup_sent_at": null
+        },
+        "ilove@cutestcouple.app": {
+            "app_name": "Cutest Couple",
+            "package": "com.terraconnectpeople.cutestc",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-15T12:40:55.590246",
+            "followup_sent_at": null
+        },
+        "planilyapps@gmail.com": {
+            "app_name": "Planily Shared Family Calendar",
+            "package": "com.planily.app",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-15T12:40:55.590246",
+            "followup_sent_at": null
+        },
+        "outlearnapp@gmail.com": {
+            "app_name": "OutLearn",
+            "package": "web.app.outlearn",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-15T12:40:55.590246",
+            "followup_sent_at": null
+        },
+        "info@uspeak.io": {
+            "app_name": "CELPIP Speaking",
+            "package": "io.uspeak.ai_speaking_practice_tool",
+            "source": "google_play",
+            "status": "PENDING",
+            "first_sent_at": null,
+            "followup_sent_at": null
+        },
+        "storyship.kids@gmail.com": {
+            "app_name": "Story Ship",
+            "package": "com.rota101.hikaye",
+            "source": "google_play",
+            "status": "PENDING",
+            "first_sent_at": null,
+            "followup_sent_at": null
+        },
+        "help@griptapp.com": {
+            "app_name": "Gym Log Workout Tracker",
+            "package": "com.gontechventures.bulkd",
+            "source": "google_play",
+            "status": "PENDING",
+            "first_sent_at": null,
             "followup_sent_at": null
         }
     },
@@ -30058,7 +30114,42 @@
         "app.bearable.lumifox",
         "com.recallcue.care",
         "com.bearable",
-        "air.com.sgn.familyguy.gp"
+        "air.com.sgn.familyguy.gp",
+        "com.bigfishgames.knittensgooglef2p",
+        "com.getexpensee.app",
+        "ai.blockhero.discovery",
+        "com.chat96.app",
+        "com.terraconnectpeople.cutestc",
+        "com.planily.app",
+        "web.app.outlearn",
+        "io.uspeak.ai_speaking_practice_tool",
+        "com.voovo.app",
+        "com.rota101.hikaye",
+        "free.programming.programming",
+        "com.aleosapps.QuizzAppSurgical",
+        "exam.npte",
+        "com.maktaba.ubongo",
+        "org.domestika",
+        "pance.exam",
+        "naplex.exam",
+        "pccn.exam",
+        "cfa.exam",
+        "inbde.exam",
+        "nsca.cpt.exam",
+        "com.teachingstrategies.teacher",
+        "com.pfa.nuzoandnamia",
+        "co.akiliandme.curiousreader.mmm",
+        "co.akiliandme.curiousreader.differentplaces_french",
+        "co.akiliandme.curiousreader.liketodo_french",
+        "co.akiliandme.curiousreader.liketodo",
+        "com.enuma.ubongo.numbertrainEN",
+        "com.teachingstrategies.myts.family",
+        "com.tadpoles.parent",
+        "com.teachingstrategies.kiddieacademy.family",
+        "com.teachingstrategies.kiddieacademy",
+        "com.teachingstrategies.student",
+        "com.teachingstrategies.c2f",
+        "com.gontechventures.bulkd"
     ],
     "used_keywords": [
         "finance",
@@ -37307,6 +37398,22 @@
         "8320646509753964518",
         "EndSpec",
         "8979963710425634832",
-        "RecallCue"
+        "RecallCue",
+        "7834216297642247382",
+        "Expensee+Apps",
+        "Trebbble",
+        "ST+Max+Studios",
+        "OVI+ANALYTICS+S.R.L.",
+        "Planily+Apps",
+        "OutLearn",
+        "USpeak+io",
+        "Voovo+Hungary",
+        "Gumeka",
+        "GeeksforGeeks",
+        "Exam+Boost+Labs",
+        "7351929119896634011",
+        "Domestika+Incorporated",
+        "Teaching+Strategies,+LLC",
+        "Gontech+Ventures"
     ]
 }
