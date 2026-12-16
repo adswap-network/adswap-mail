@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-15",
-        "sent_today": 6
+        "last_run_date": "2026-12-16",
+        "sent_today": 4
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8665,9 +8665,9 @@
             "app_name": "Age of Rivals",
             "package": "com.robotogames.ageofrivals",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-02T16:08:21.376801",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-16T06:34:22.058112"
         },
         "witz@loudsrl.com": {
             "app_name": "WITZ Trivia Quiz with Friends",
@@ -9169,24 +9169,24 @@
             "app_name": "CELPIP Speaking",
             "package": "io.uspeak.ai_speaking_practice_tool",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-16T06:34:22.058112",
             "followup_sent_at": null
         },
         "storyship.kids@gmail.com": {
             "app_name": "Story Ship",
             "package": "com.rota101.hikaye",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-16T06:34:22.058112",
             "followup_sent_at": null
         },
         "help@griptapp.com": {
             "app_name": "Gym Log Workout Tracker",
             "package": "com.gontechventures.bulkd",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-16T06:34:22.058112",
             "followup_sent_at": null
         }
     },
