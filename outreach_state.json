@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-17",
-        "sent_today": 19
+        "sent_today": 48
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8841,127 +8841,127 @@
             "app_name": "Help Scout",
             "package": "net.helpscout.android",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-06T10:24:54.542669",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "gmanlabsdev@gmail.com": {
             "app_name": "Daily Astrology",
             "package": "com.vedicastrology",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-06T10:24:54.542669",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "digitalsupport@egym.de": {
             "app_name": "Fitness Gym",
             "package": "com.netpulse.mobile.fitnessgymfreiburg",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-06T19:17:05.523693",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "we@nevr.app": {
             "app_name": "Slide Dish",
             "package": "app.nevr.slidedish",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-07T01:52:27.230704",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "petar.jovanovic@digitalcontrol.me": {
             "app_name": "TRAVELAIZER",
             "package": "me.digitalcontrol.travelaizer",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-07T01:52:27.230704",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "hello@cleansimpleeats.com": {
             "app_name": "Clean Simple Eats +",
             "package": "com.cleansimpleeats.cseplus",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-07T01:52:27.230704",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "support@oxycise.com": {
             "app_name": "Oxycise! Zero-Impact Fitness",
             "package": "tv.uscreen.oxycise",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-07T11:35:39.982197",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "operation@endurra.co": {
             "app_name": "NewsCvg",
             "package": "ai.growth.zipped",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-07T11:35:39.982197",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "adam@efficienthomessl.email": {
             "app_name": "Easy Rider Tenerife",
             "package": "com.easyrider.tenerife",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-07T11:35:39.982197",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "contact@meteopace.com": {
             "app_name": "MeteoPace",
             "package": "com.raceweather.app",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-08T02:02:24.532042",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "acepdgapp@gmail.com": {
             "app_name": "Ace PDG+SJT 2026 USAF PFE Prep",
             "package": "com.acepdgapp",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-08T02:02:24.532042",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "support@emaldo.com": {
             "app_name": "Emaldo",
             "package": "com.hps.emaldo",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-08T02:02:24.532042",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "hello@tablerapp.com": {
             "app_name": "Tabler",
             "package": "com.nxtlvl.tabler",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-08T13:14:55.794749",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "thenourisha@gmail.com": {
             "app_name": "Nourisha",
             "package": "com.eatnourisha.app",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-08T13:14:55.794749",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "support@beautysociety.com": {
             "app_name": "Beauty Society",
             "package": "com.beautysociety.shop.android",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-08T13:14:55.794749",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "hello@daily-harvest.com": {
             "app_name": "Daily Harvest",
             "package": "com.dailyharvest.android",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "REPLIED",
             "first_sent_at": "2026-12-08T13:14:55.794749",
             "followup_sent_at": null
         },
@@ -8969,23 +8969,23 @@
             "app_name": "SynkedUP",
             "package": "com.tussey.synkedup",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-09T00:10:07.352149",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "support@dognote.app": {
             "app_name": "DogNote",
             "package": "app.dognote",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-09T00:10:07.352149",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "orders@cadenlane.com": {
             "app_name": "Caden Lane",
             "package": "co.tapcart.app.id_bM1Y4OZTm0",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "REPLIED",
             "first_sent_at": "2026-12-09T11:27:04.170411",
             "followup_sent_at": null
         },
@@ -8993,89 +8993,89 @@
             "app_name": "Citron",
             "package": "co.citronapp.citron",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-09T11:27:04.170411",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "hello@ridesum.se": {
             "app_name": "Ridesum",
             "package": "com.ridesum.app",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-10T03:04:49.660328",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "support@lmmedia.co.za": {
             "app_name": "Lion Mountain TV",
             "package": "com.lionmountaintv",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-10T03:04:49.660328",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "soethihanaung@gmail.com": {
             "app_name": "Sati",
             "package": "com.soethihanaung.sati",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-10T03:04:49.660328",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "hiphopofficialteam@gmail.com": {
             "app_name": "Money Manager",
             "package": "com.officialbrain.money_manager",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-10T18:15:58.292517",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "leonardomondaine@gmail.com": {
             "app_name": "Nimo",
             "package": "com.leonardomondaine.nimo",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-10T18:15:58.292517",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "support@unomage.com": {
             "app_name": "Weekly",
             "package": "com.unomage.weekly",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-10T18:15:58.292517",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "contact@sobotlar.com": {
             "app_name": "Meet SO",
             "package": "az.chatmeet.app",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-10T18:15:58.292517",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "support@freshcleantees.com": {
             "app_name": "Fresh Clean Tees",
             "package": "co.tapcart.app.id_enRbOPt2CH",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-10T18:15:58.292517",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "info@gleanapp.com": {
             "app_name": "Glean App",
             "package": "com.glean.prod.android",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-11T09:43:54.416076",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "iletisim@paraflytravel.com": {
             "app_name": "ParaflyTravel",
             "package": "com.lidyateknoloji.travel",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-11T09:43:54.416076",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T22:49:11.714445"
         },
         "support@dbddpro.com": {
             "app_name": "DBDD",
@@ -9235,6 +9235,14 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-17T18:27:40.045351",
+            "followup_sent_at": null
+        },
+        "saniservice76@gmail.com": {
+            "app_name": "Kanbanly",
+            "package": "com.radeema.facture",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-17T22:49:11.714445",
             "followup_sent_at": null
         }
     },
@@ -30260,7 +30268,14 @@
         "com.to.loseweight",
         "de.walk15.pedometer",
         "app.exagg",
-        "com.ispin.quizbreak"
+        "com.ispin.quizbreak",
+        "com.radeema.facture",
+        "com.dousarri.quran.chmel",
+        "com.keouai.saaad.ghamdi",
+        "com.maaaykli.tajouid.tachmo",
+        "com.raad.kourdi.qouran",
+        "com.maanshaouii.quran.chmel",
+        "com.ajjami.qurankarim.teleouat"
     ],
     "used_keywords": [
         "finance",
@@ -37540,6 +37555,7 @@
         "TO+Solutions",
         "Walk15",
         "JU+JING+HOLDING+LIMITED",
-        "iSPIN+Apps"
+        "iSPIN+Apps",
+        "KOMATA+SERVICES"
     ]
 }
