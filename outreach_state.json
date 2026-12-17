@@ -1,8 +1,8 @@
 {
     "config": {
         "start_date": "2026-09-12",
-        "last_run_date": "2026-12-16",
-        "sent_today": 11
+        "last_run_date": "2026-12-17",
+        "sent_today": 4
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8737,25 +8737,25 @@
             "app_name": "Arm Care",
             "package": "com.soluntech.armcare",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-04T09:42:48.552122",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T00:06:48.363152"
         },
         "support@trofee.live": {
             "app_name": "Trofee",
             "package": "live.trofee.app",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-04T09:42:48.552122",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T00:06:48.363152"
         },
         "civitatis@civitatis.com": {
             "app_name": "Prague Guide by Civitatis",
             "package": "com.civitatis.praga",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-04T09:42:48.552122",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T00:06:48.363152"
         },
         "ddtechstudio8@gmail.com": {
             "app_name": "StudyTrack",
@@ -9187,6 +9187,14 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-16T06:34:22.058112",
+            "followup_sent_at": null
+        },
+        "concepft@gmail.com": {
+            "app_name": "Magic Sort",
+            "package": "com.ConceptSoft.MagicSort",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-17T00:06:48.363152",
             "followup_sent_at": null
         }
     },
@@ -30149,7 +30157,21 @@
         "com.teachingstrategies.kiddieacademy",
         "com.teachingstrategies.student",
         "com.teachingstrategies.c2f",
-        "com.gontechventures.bulkd"
+        "com.gontechventures.bulkd",
+        "com.ConceptSoft.MagicSort",
+        "com.conceptsoft.magic_blocks",
+        "com.conceptsoft.smashfest",
+        "com.concepft.video_voice_changer",
+        "com.conceptsoft.block_blast",
+        "com.ConceptSoft.OrderTapping",
+        "com.ConecptSoft.BipartiteMatching",
+        "com.nexacore.coinclicker",
+        "com.nexacore.vaultline",
+        "com.nexacore.mukbang",
+        "com.nexacore.cubesolver",
+        "com.nexacore.skiresort",
+        "com.nexacore.librarytidy",
+        "com.nexacore.landlord"
     ],
     "used_keywords": [
         "finance",
@@ -37414,6 +37436,8 @@
         "7351929119896634011",
         "Domestika+Incorporated",
         "Teaching+Strategies,+LLC",
-        "Gontech+Ventures"
+        "Gontech+Ventures",
+        "Concepft",
+        "5511541914598585149"
     ]
 }
