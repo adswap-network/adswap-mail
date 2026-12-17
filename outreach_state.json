@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-17",
-        "sent_today": 6
+        "sent_today": 11
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8769,17 +8769,17 @@
             "app_name": "Keep Notes",
             "package": "com.hutstacks.keepnote",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-04T19:05:45.627887",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T13:09:20.544247"
         },
         "support@mindbook.space": {
             "app_name": "Mindbook",
             "package": "com.melihcandemir.mindbook",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-04T19:05:45.627887",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T13:09:20.544247"
         },
         "kcr0976@gmail.com": {
             "app_name": "Finch",
@@ -9208,6 +9208,30 @@
         "contact@quiztr.com": {
             "app_name": "Flashcards, Quiz Maker",
             "package": "com.quiztr.mobile.app",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-17T13:09:20.544247",
+            "followup_sent_at": null
+        },
+        "marketing@amaholdings.com": {
+            "app_name": "The Loaded Tea Shop",
+            "package": "com.fuego.theloadedteashop",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-17T13:09:20.544247",
+            "followup_sent_at": null
+        },
+        "support@tryperdiem.com": {
+            "app_name": "Tikka Shack",
+            "package": "com.tryperdiem.wh.tikkashack",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-17T13:09:20.544247",
+            "followup_sent_at": null
+        },
+        "apps@to-solutions.in": {
+            "app_name": "Pedometer & Step Counter",
+            "package": "pedometer.steptracker.stepcounter.walkingtracker",
             "source": "google_play",
             "status": "PENDING",
             "first_sent_at": null,
@@ -30201,7 +30225,40 @@
         "com.piimobile.ai.mathai",
         "com.piimobile.stylelina",
         "com.piimobile.ai.story",
-        "com.piimobile.ai.characterchat"
+        "com.piimobile.ai.characterchat",
+        "com.fuego.theloadedteashop",
+        "com.CScocoandmeg20.android",
+        "com.tryperdiem.wh.tikkashack",
+        "com.CSwildasher.android",
+        "com.CScircamodernat52.android",
+        "com.CSwitchesandstitches.android",
+        "com.CSshaironssalon.android",
+        "com.CSsouthernthreads.android",
+        "com.CSbanksandbelle.android",
+        "com.tryperdiem.franchise.pitastreetfood",
+        "com.connexup.mbbc268b361bb4b0a845e943acaba4841.consumer",
+        "com.loyaltyplant.partner.sevenleavescafe",
+        "com.tryperdiem.franchise.shanesribshack",
+        "com.tryperdiem.franchise.grouchosdeli",
+        "com.tryperdiem.franchise.cinnaholic",
+        "mz.co.dlg.offspend",
+        "mz.co.dlg.profile",
+        "mz.co.dlg.lifetips",
+        "mz.co.dlg.kidsgeography",
+        "mz.co.dlg.kidsquiz",
+        "kr.webook.noritrader",
+        "kr.webook.norifocus",
+        "kr.webook.norisleep",
+        "kr.webook.norienglish",
+        "kr.webook.norimath",
+        "kr.webook.norireadlock",
+        "kr.webook.noriscanner",
+        "pedometer.steptracker.stepcounter.walkingtracker",
+        "com.gallery.photoalbum.photogallery",
+        "contacts.phonecalls.phonedialer",
+        "com.alllanguagestranslator.translate",
+        "com.to.loseweight",
+        "de.walk15.pedometer"
     ],
     "used_keywords": [
         "finance",
@@ -37472,6 +37529,13 @@
         "Khabeer+Tech",
         "Zomil",
         "0x53",
-        "PII+MOBILE+LIMITED"
+        "PII+MOBILE+LIMITED",
+        "The+Loaded+Tea+Shop",
+        "CommentSold+Apps+XXV",
+        "9018459493499909440",
+        "6091663323509033694",
+        "NoriWorld",
+        "TO+Solutions",
+        "Walk15"
     ]
 }
