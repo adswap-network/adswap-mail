@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-17",
-        "sent_today": 11
+        "sent_today": 19
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8785,57 +8785,57 @@
             "app_name": "Finch",
             "package": "com.xinran.finch",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-04T19:05:45.627887",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T18:27:40.045351"
         },
         "mayingcai1987@gmail.com": {
             "app_name": "To-Do List",
             "package": "com.sunfire.todolist.tasks",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-05T01:48:59.345120",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T18:27:40.045351"
         },
         "arieshgs@gmail.com": {
             "app_name": "Retro Fighters",
             "package": "com.retrofighters.streetfury",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-05T10:44:11.907887",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T18:27:40.045351"
         },
         "gigasonet.contact@gmail.com": {
             "app_name": "Randoms",
             "package": "com.gigasonet.randomschat",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-05T10:44:11.907887",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T18:27:40.045351"
         },
         "user.service@relecompany.com": {
             "app_name": "AnySchedule",
             "package": "com.rele.anyschedule",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-05T19:15:59.900553",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T18:27:40.045351"
         },
         "help.appslab@gmail.com": {
             "app_name": "Photo Widget Pro",
             "package": "com.appslab.photo.widgetspro",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-05T19:15:59.900553",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T18:27:40.045351"
         },
         "contact@qdan.co.jp": {
             "app_name": "ExpMap",
             "package": "com.qdanapps.expmap",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-06T10:24:54.542669",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T18:27:40.045351"
         },
         "help@helpscout.com": {
             "app_name": "Help Scout",
@@ -9233,8 +9233,8 @@
             "app_name": "Pedometer & Step Counter",
             "package": "pedometer.steptracker.stepcounter.walkingtracker",
             "source": "google_play",
-            "status": "PENDING",
-            "first_sent_at": null,
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-17T18:27:40.045351",
             "followup_sent_at": null
         }
     },
@@ -30258,7 +30258,9 @@
         "contacts.phonecalls.phonedialer",
         "com.alllanguagestranslator.translate",
         "com.to.loseweight",
-        "de.walk15.pedometer"
+        "de.walk15.pedometer",
+        "app.exagg",
+        "com.ispin.quizbreak"
     ],
     "used_keywords": [
         "finance",
@@ -37536,6 +37538,8 @@
         "6091663323509033694",
         "NoriWorld",
         "TO+Solutions",
-        "Walk15"
+        "Walk15",
+        "JU+JING+HOLDING+LIMITED",
+        "iSPIN+Apps"
     ]
 }
