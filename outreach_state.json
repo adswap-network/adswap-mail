@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-17",
-        "sent_today": 4
+        "sent_today": 6
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -8761,9 +8761,9 @@
             "app_name": "StudyTrack",
             "package": "com.deepakdhanoliya9131.StudyTrack",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-04T19:05:45.627887",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-17T05:54:32.432867"
         },
         "hutkutter@gmail.com": {
             "app_name": "Keep Notes",
@@ -9195,6 +9195,22 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-17T00:06:48.363152",
+            "followup_sent_at": null
+        },
+        "contact@zomil.app": {
+            "app_name": "Anonymous Chat",
+            "package": "app.tchatanonyme",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-17T05:54:32.432867",
+            "followup_sent_at": null
+        },
+        "contact@quiztr.com": {
+            "app_name": "Flashcards, Quiz Maker",
+            "package": "com.quiztr.mobile.app",
+            "source": "google_play",
+            "status": "PENDING",
+            "first_sent_at": null,
             "followup_sent_at": null
         }
     },
@@ -30171,7 +30187,21 @@
         "com.nexacore.cubesolver",
         "com.nexacore.skiresort",
         "com.nexacore.librarytidy",
-        "com.nexacore.landlord"
+        "com.nexacore.landlord",
+        "app.tasklypro.board",
+        "gmat.exam",
+        "app.tchatanonyme",
+        "app.rencontreamicale",
+        "app.deafdating",
+        "app.farmersdating",
+        "app.curvydating",
+        "app.rencontrelesbienne",
+        "app.rencontrechretienne",
+        "com.quiztr.mobile.app",
+        "com.piimobile.ai.mathai",
+        "com.piimobile.stylelina",
+        "com.piimobile.ai.story",
+        "com.piimobile.ai.characterchat"
     ],
     "used_keywords": [
         "finance",
@@ -37438,6 +37468,10 @@
         "Teaching+Strategies,+LLC",
         "Gontech+Ventures",
         "Concepft",
-        "5511541914598585149"
+        "5511541914598585149",
+        "Khabeer+Tech",
+        "Zomil",
+        "0x53",
+        "PII+MOBILE+LIMITED"
     ]
 }
