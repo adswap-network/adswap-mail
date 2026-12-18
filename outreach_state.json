@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-18",
-        "sent_today": 2
+        "sent_today": 6
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -9097,33 +9097,33 @@
             "app_name": "Fitness Logbook",
             "package": "com.fitnesslogbook.app",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-12T03:24:00.742091",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-18T09:39:07.632948"
         },
         "contact@jcoronado.dev": {
             "app_name": "Minimal Bitcoin Widget",
             "package": "com.jcoronado.minimalbitcoinwidget",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-13T08:35:31.657153",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-18T09:39:07.632948"
         },
         "contact@mainquest.net": {
             "app_name": "MainQuest",
             "package": "com.endspec.mainquest",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-14T00:56:36.313290",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-18T09:39:07.632948"
         },
         "support@joinfoxtale.com": {
             "app_name": "Foxtale",
             "package": "app.bearable.lumifox",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-14T00:56:36.313290",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-18T09:39:07.632948"
         },
         "info@recallcue.com": {
             "app_name": "RecallCue",
