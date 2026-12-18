@@ -2,7 +2,7 @@
     "config": {
         "start_date": "2026-09-12",
         "last_run_date": "2026-12-18",
-        "sent_today": 6
+        "sent_today": 8
     },
     "leads": {
         "funnyghostgames@gmail.com": {
@@ -9129,9 +9129,9 @@
             "app_name": "RecallCue",
             "package": "com.recallcue.care",
             "source": "google_play",
-            "status": "FIRST_SENT",
+            "status": "FOLLOWUP_SENT",
             "first_sent_at": "2026-12-14T00:56:36.313290",
-            "followup_sent_at": null
+            "followup_sent_at": "2026-12-18T16:15:37.289772"
         },
         "hello@blockhero.ai": {
             "app_name": "BlockHero Crypto Portfolio",
@@ -9243,6 +9243,14 @@
             "source": "google_play",
             "status": "FIRST_SENT",
             "first_sent_at": "2026-12-17T22:49:11.714445",
+            "followup_sent_at": null
+        },
+        "contact@superplusgames.com": {
+            "app_name": "Secret Greenhouse",
+            "package": "com.superplusgames.greenhouse",
+            "source": "google_play",
+            "status": "FIRST_SENT",
+            "first_sent_at": "2026-12-18T16:15:37.289772",
             "followup_sent_at": null
         }
     },
@@ -30275,7 +30283,13 @@
         "com.maaaykli.tajouid.tachmo",
         "com.raad.kourdi.qouran",
         "com.maanshaouii.quran.chmel",
-        "com.ajjami.qurankarim.teleouat"
+        "com.ajjami.qurankarim.teleouat",
+        "com.cbs.ott",
+        "com.catsing.music",
+        "com.bigcool.puzzle.designdiary",
+        "com.superplusgames.greenhouse",
+        "com.superplusgames.tower",
+        "com.superplusgames.sugarsnap"
     ],
     "used_keywords": [
         "finance",
@@ -37556,6 +37570,8 @@
         "Walk15",
         "JU+JING+HOLDING+LIMITED",
         "iSPIN+Apps",
-        "KOMATA+SERVICES"
+        "KOMATA+SERVICES",
+        "LAUGHTEK+LIMITED",
+        "5374976432969357837"
     ]
 }
